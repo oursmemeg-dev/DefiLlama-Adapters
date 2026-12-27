@@ -1,6 +1,6 @@
 const { bsc: { USDC } } = require('../helper/coreAssets.json')
-const store = '0x046954977115a029684e1269df4148B9398C131a'
-const vault = '0x2c9782B4FDa926135a47Ae99D00E4f1338773B75'
+const store = '0x7323E79DBfFC5e8f734aC61a7feE1e762815E972'
+const vault = '0xBdf8fCb131827A8C3C81aa9b7ac54F0F436C3deC'
 // keccak256(abi.encode("MARKET_LIST"))
 const marketList = '0xcdac201abd09598973b1365dbbaeb65ff0f370d30bb5c7440dc3341f570b2e38'
 
